@@ -1,0 +1,19 @@
+.
+├── components/
+│   ├── EditControls.tsx
+│   ├── Header.tsx
+│   ├── ImageDisplay.tsx
+│   ├── ImageUploader.tsx
+│   ├── Spinner.tsx
+│   └── icons/
+│       ├── ImageIcon.tsx
+│       ├── SparklesIcon.tsx
+│       ├── UploadIcon.tsx
+│       └── WandIcon.tsx
+├── services/
+│   └── geminiService.ts
+├── App.tsx
+├── index.html
+├── index.tsx
+├── metadata.json
+└── types.ts
